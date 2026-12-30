@@ -1,0 +1,16 @@
+{
+  "id": "dm-vampire-superieur",
+  "title": "Death March - Vampire supérieur",
+  "description": "Race et profession Vampire supérieur (création maison) : 30 dons en trois versions, sorts de sang, dévotions, griffes et morsure. Caractéristiques, réserve de sang, régénération et armes suivent les niveaux automatiquement.",
+  "version": "1.0.0",
+  "url": "https://github.com/SlymZCore/dm-vampire-superieur",
+  "manifest": "https://github.com/SlymZCore/dm-vampire-superieur/releases/latest/download/module.json",
+  "download": "https://github.com/SlymZCore/dm-vampire-superieur/releases/download/v1.0.0/dm-vampire-superieur.zip",
+  "compatibility": { "minimum": "14", "verified": "14.363" },
+  "relationships": { "systems": [{ "id": "witcher-ttrpg-death-march", "type": "system", "compatibility": { "minimum": "1.5.3" } }] },
+  "socket": true,
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/vampire.css"],
+  "packs": [{ "name": "vampire", "label": "Vampire supérieur", "path": "packs/vampire", "type": "Item", "system": "witcher-ttrpg-death-march", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } }],
+  "flags": { "dm-createur-personnage": { "extension": "scripts/createur.mjs" } }
+}
